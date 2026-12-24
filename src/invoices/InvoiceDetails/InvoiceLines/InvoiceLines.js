@@ -84,7 +84,7 @@ const getResultFormatter = ({
       currency={currency}
     />
   ),
-  polNumber: ({ poLineId, ...line }) => (
+  polNumber: ({ poLineId, rowIndex: _rowIndex, ...line }) => (
     <InvoiceLineOrderLineNumber
       invoiceLine={line}
       poLineNumber={orderlinesMap?.[poLineId]?.poLineNumber}

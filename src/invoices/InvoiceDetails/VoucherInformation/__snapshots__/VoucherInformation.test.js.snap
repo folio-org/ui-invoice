@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`VoucherInformation should render correct structure for invoice voucher info 1`] = `
 <DocumentFragment>
@@ -24,7 +24,6 @@ exports[`VoucherInformation should render correct structure for invoice voucher 
       class="mclGridBody"
       data-total-count="0"
       role="grid"
-      tabindex="0"
     >
       <div
         class="mclHeaderContainer"

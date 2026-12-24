@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`InvoiceLineInformation should display info invoice line connected to order line 1`] = `
 <DocumentFragment>
@@ -351,7 +351,6 @@ exports[`InvoiceLineInformation should display info invoice line connected to or
               data-total-count="0"
               id="list-item-reference-numbers"
               role="grid"
-              tabindex="0"
             >
               <div
                 class="mclHeaderContainer"
@@ -780,7 +779,6 @@ exports[`InvoiceLineInformation should display info invoice line not connected t
               data-total-count="0"
               id="list-item-reference-numbers"
               role="grid"
-              tabindex="0"
             >
               <div
                 class="mclHeaderContainer"
