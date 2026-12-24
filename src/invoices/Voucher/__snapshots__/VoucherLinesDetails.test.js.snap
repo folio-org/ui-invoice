@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`VoucherLinesDetails should render correct structure 1`] = `
 <DocumentFragment>
@@ -23,7 +23,6 @@ exports[`VoucherLinesDetails should render correct structure 1`] = `
       class="mclGridBody"
       data-total-count="0"
       role="grid"
-      tabindex="0"
     >
       <div
         class="mclHeaderContainer"

@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`InvoiceLineForm component should render correct structure 1`] = `
 <DocumentFragment>
@@ -493,10 +493,10 @@ exports[`InvoiceLineForm component should render correct structure 1`] = `
                                       autocorrect="off"
                                       id="dp-8"
                                       name="subscriptionStart"
-                                      placeholder="MM/DD/YYYY"
+                                      placeholder="DD/MM/YYYY"
                                       spellcheck="false"
                                       type="text"
-                                      value="06/09/2021"
+                                      value="09/06/2021"
                                     />
                                     <div
                                       class="endControls"
@@ -585,10 +585,10 @@ exports[`InvoiceLineForm component should render correct structure 1`] = `
                                       autocorrect="off"
                                       id="dp-9"
                                       name="subscriptionEnd"
-                                      placeholder="MM/DD/YYYY"
+                                      placeholder="DD/MM/YYYY"
                                       spellcheck="false"
                                       type="text"
-                                      value="06/18/2021"
+                                      value="18/06/2021"
                                     />
                                     <div
                                       class="endControls"

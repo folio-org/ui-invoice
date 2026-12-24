@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`AdjustmentsDetails should display adjustments table 1`] = `
 <DocumentFragment>
@@ -24,7 +24,6 @@ exports[`AdjustmentsDetails should display adjustments table 1`] = `
           data-total-count="0"
           id="invoice-lines-adjustments-list"
           role="grid"
-          tabindex="0"
         >
           <div
             class="mclHeaderContainer"
