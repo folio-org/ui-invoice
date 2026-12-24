@@ -496,7 +496,7 @@ exports[`InvoiceLineForm component should render correct structure 1`] = `
                                       placeholder="MM/DD/YYYY"
                                       spellcheck="false"
                                       type="text"
-                                      value="09/06/2021"
+                                      value="06/09/2021"
                                     />
                                     <div
                                       class="endControls"
@@ -588,7 +588,7 @@ exports[`InvoiceLineForm component should render correct structure 1`] = `
                                       placeholder="MM/DD/YYYY"
                                       spellcheck="false"
                                       type="text"
-                                      value="18/06/2021"
+                                      value="06/18/2021"
                                     />
                                     <div
                                       class="endControls"
