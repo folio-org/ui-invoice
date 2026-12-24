@@ -6,6 +6,7 @@
 * Do not send cancellation note when duplicating cancelled invoices. Refs UINV-636.
 * Integrate the Connected Tasks/Jobs fourth pane into Invoice and Invoice line detail views. Refs UINV-637.
 * Do not display metadata fields in the invoice and invoice line version views. Refs UINV-639.
+* POL will not link to invoice line via POL Look-up link icon. Refs UINV-642.
 
 ## [8.0.0](https://github.com/folio-org/ui-invoice/tree/v8.0.0) (2026-04-17)
 [Full Changelog](https://github.com/folio-org/ui-invoice/compare/v7.0.5...v8.0.0)
